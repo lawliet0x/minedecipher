@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "customConditions": ["browser"],
+    "types": [],
+    "rootDir": "src/client"
+  },
+  "include": ["src/client/**/*.ts"],
+  "exclude": []
+}

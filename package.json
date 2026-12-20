@@ -1,0 +1,35 @@
+{
+  "name": "mine-decipher",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=24.18.0"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.reddit-client.json && tsc --noEmit -p tsconfig.reddit-server.json && vite build",
+    "playtest": "devvit playtest",
+    "publish": "devvit publish",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node --test tests/online.test.mjs",
+    "check:reddit": "node tests/check-reddit-package.mjs"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0",
+    "@supabase/supabase-js": "^2.89.0",
+    "@devvit/web": "0.15.7",
+    "@hono/node-server": "2.1.11",
+    "hono": "4.13.23"
+  },
+  "devDependencies": {
+    "@devvit/start": "0.15.7",
+    "devvit": "0.15.7",
+    "@types/node": "^24.13.3",
+    "typescript": "6.0.3",
+    "vite": "8.4.2"
+  },
+  "allowScripts": {
+    "esbuild@0.25.9": true
+  }
+}
